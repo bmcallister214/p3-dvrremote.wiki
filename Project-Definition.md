@@ -1,22 +1,22 @@
 Project Definition Questions
-Answer the following questions in your own words.
 
 1. Why does this project need to exist?
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi.
+- To try and make an easier way to use a DVR remote and user friendly.
 
 2. What aspects of this project are good user experiences?
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi.
+- Working through how to make a remote easy to use for everyone to use. Figure out problems with remotes.
 
 3. What aspects of this project are bad user experiences?
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi.
+-The fact that it doesn't actually work so there is no way to test if it actually works.
 
 4. Describe the user(s) of, and also how they are using -- this project?
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi.
+- The users are anyone who uses a DVR and need the remote.
+- Users who have problems figuring out the remotes and need something similar.
 
 5. What solutions may exist to improve the overall User Experience (UX)? Reference
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi.
+- 
