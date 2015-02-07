@@ -10,7 +10,7 @@ Project Definition Questions
 
 3. What aspects of this project are bad user experiences?
 
--The fact that it doesn't actually work so there is no way to test if it actually works.
+- The fact that it doesn't actually work so there is no way to test if it actually works.
 
 4. Describe the user(s) of, and also how they are using -- this project?
 
